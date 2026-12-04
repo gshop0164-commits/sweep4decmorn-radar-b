@@ -50,7 +50,10 @@ MAX_PICKS = 10
 
 # Weights for the percentile-ranked signals, fitted on the 12 practice
 # snapshots (dev: 10/13 cases pass at bar 0.4, incl. all 3 no-breakout
-# weeks answered empty).
+# weeks answered empty). Feasibility carries the largest weight because
+# a game that cannot plausibly reach 100k visits in 30 days cannot break
+# out no matter how loved it is; the daily-series signals only shape and
+# gate, they never rank on their own.
 W_FAV_RATE = 1.0
 W_SESSION = 1.0
 W_FEAS = 1.5
